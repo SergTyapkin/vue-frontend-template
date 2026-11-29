@@ -34,14 +34,14 @@
     "test:lighthouse": "node scripts/lighthouse.mjs"
   },
   "dependencies": {
-    "nuxt": "4.6.2",
+    "nuxt": "4.7.0",
     "vue": "3.5.44",
     "vue-router": "5.4.0",
-    "@nuxtjs/color-mode": "4.0.1",
-    "@nuxtjs/i18n": "10.6.0",
-    "@nuxt/fonts": "1.0.1",
-    "@nuxt/icon": "2.5.1",
-    "@nuxt/image": "2.1.0",
+    "@nuxtjs/color-mode": "4.1.0",
+    "@nuxtjs/i18n": "10.7.0",
+    "@nuxt/fonts": "1.2.1",
+    "@nuxt/icon": "2.6.3",
+    "@nuxt/image": "2.2.1",
     "@pinia/nuxt": "1.0.3",
     "pinia": "4.1.0",
     "naive-ui": "2.45.3",
@@ -58,8 +58,8 @@
     "workbox-expiration": "7.4.1",
     "openid-client": "6.8.8",
     "nuxt-auth-utils": "0.5.32",
-    "@nuxtjs/sitemap": "9.1.0",
-    "@nuxtjs/robots": "7.0.2"
+    "@nuxtjs/sitemap": "9.2.0",
+    "@nuxtjs/robots": "7.1.0"
   },
   "devDependencies": {
     "typescript": "5.9.3",
